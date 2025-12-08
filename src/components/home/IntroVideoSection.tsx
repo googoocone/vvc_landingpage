@@ -12,7 +12,7 @@ export function IntroVideoSection() {
                         <span className="bg-teal-500 rounded-full w-2 h-2 inline-block"></span>
                         1:1 咨询
                     </Link>
-                    <Link href="#success" className="font-bold hover:text-[#10a37f] transition-colors">
+                    <Link href="#reviews" className="font-bold hover:text-[#10a37f] transition-colors">
                         成功案例
                     </Link>
                     <Link href="#blog" className="font-bold hover:text-[#10a37f] transition-colors">
@@ -55,7 +55,7 @@ export function IntroVideoSection() {
                                         成功案例分享
                                     </p>
                                 </div>
-                                <Link href="#success" className="inline-flex w-fit items-center rounded-full bg-[#758a48] px-4 py-2 text-xs font-medium text-white transition-colors hover:bg-black/20">
+                                <Link href="#reviews" className="inline-flex w-fit items-center rounded-full bg-[#758a48] px-4 py-2 text-xs font-medium text-white transition-colors hover:bg-black/20">
                                     查看案例
                                 </Link>
                             </div>

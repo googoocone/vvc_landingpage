@@ -2,21 +2,21 @@ import { Star } from "lucide-react";
 
 const reviews = [
     {
-        name: "김민수",
-        role: "미국 UCLA 합격",
-        content: "VVC 선생님들의 꼼꼼한 에세이 첨삭 덕분에 꿈에 그리던 대학에 합격할 수 있었습니다. 특히 인터뷰 준비 과정이 정말 큰 도움이 되었습니다.",
-        image: null, // Placeholder if no image
-    },
-    {
-        name: "이영희",
-        role: "영국 Cambridge 합격",
-        content: "처음에는 막막하기만 했는데, 체계적인 로드맵을 제시해주셔서 믿고 따라갈 수 있었습니다. 결과적으로 원하던 대학에 합격하게 되어 너무 기쁩니다.",
+        name: "金敏秀",
+        role: "美国 UCLA 录取",
+        content: "多亏了VVC老师们细致的文书修改，我才能被梦想中的大学录取。特别是面试准备过程，给了我很大的帮助。",
         image: null,
     },
     {
-        name: "박지성",
-        role: "캐나다 Toronto U 합격",
-        content: "비자 수속부터 숙소 문제까지 세심하게 챙겨주셔서 유학 준비에만 집중할 수 있었습니다. VVC를 선택한 건 최고의 결정이었습니다.",
+        name: "李英熙",
+        role: "英国剑桥大学 录取",
+        content: "起初我很迷茫，但老师们提供了系统的规划路线图，让我能够安心跟随。最终被心仪的大学录取，真的非常高兴。",
+        image: null,
+    },
+    {
+        name: "朴智星",
+        role: "加拿大多伦多大学 录取",
+        content: "从签证办理到住宿安排，每一个细节都照顾得很周到，让我能专注于留学准备。选择VVC是我做过最好的决定。",
         image: null,
     },
 ];
@@ -27,10 +27,10 @@ export function Reviews() {
             <div className="mx-auto w-full max-w-[1200px] px-4 md:px-6">
                 <div className="text-center mb-16">
                     <h2 className="text-3xl font-bold tracking-tight sm:text-4xl text-gray-900">
-                        학생들의 생생한 후기
+                        学生真实评价
                     </h2>
                     <p className="mt-4 text-lg text-gray-500">
-                        VVC와 함께 합격의 꿈을 이룬 학생들의 이야기를 들어보세요.
+                        听听那些通过VVC实现名校梦的学生们怎么说。
                     </p>
                 </div>
 
